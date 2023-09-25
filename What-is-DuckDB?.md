@@ -1,0 +1,1 @@
+An in-process embedded analytical database.
