@@ -1,0 +1,1 @@
+The industry standard control plane for data. Using SQL and python models along with YAML configuration, you can manage data operations in a testable and version-controlled repository.
