@@ -1,0 +1,1 @@
+A cloud warehouse based on [DuckDB](https://github.com/gwenwindflower/octocatalog/wiki/What-is-DuckDB%3F).
