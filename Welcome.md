@@ -1,0 +1,1 @@
+Welcome to the octocatalog wiki! Here you'll find more detail about the project, the tools involved, and how you can contribute.
